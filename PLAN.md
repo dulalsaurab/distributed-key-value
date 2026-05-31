@@ -304,4 +304,4 @@ Phase 5:
 - **Why vnodes?** Even load distribution; real DynamoDB uses 256 vnodes per node
 - **CAP in this system:** Choosing W=2 with N=3 means we tolerate 1 node failure (AP system by default; CP if R+W>N)
 - **Why LWW over vector clocks?** Simpler, sufficient when clients include timestamps; vector clocks needed for concurrent writes from multiple clients
-- **Why gossip over centralized registry?** No SPOF; O(log N) convergence; how Cassandra and DynamoDB do it and more
+- **Why gossip over centralized registry?** No SPOF; O(log N) convergence; how Cassandra and DynamoDB do it and more..
